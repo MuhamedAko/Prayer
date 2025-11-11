@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Prayer</string>
+
+    <string name="maghrib">Maghrib</string>
+    <string name="time_remains">Time Remains</string>
+    <string name="date_location">17 Rabī\' ath-thānī 1447, Kalar</string>
+    <string name="fajr">Fajr</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="dhuhr">Dhuhr</string>
+    <string name="asr">Asr</string>
+    <string name="maghrib_small">Maghrib</string>
+    <string name="isha">Isha</string>
+    <string name="prayers">Prayers</string>
+    <string name="azkars">Azkars</string>
+    <string name="qibla">Qibla</string>
+    <string name="names">Names</string>
+    <string name="more">More</string>
+</resources>
